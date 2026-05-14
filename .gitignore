@@ -1,0 +1,10 @@
+venv/
+venv_gpu/
+__pycache__/
+data/raw/
+data/processed/
+notebooks/
+*.csv
+uploads/*.sqlite3*
+.env
+.vercel

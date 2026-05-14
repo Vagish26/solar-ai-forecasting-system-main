@@ -1,0 +1,17 @@
+venv/
+venv_gpu/
+__pycache__/
+data/
+notebooks/
+powerbi/
+sql/
+uploads/
+docs/
+dashboard/
+*.csv
+*.pkl
+*.h5
+*.pt
+.env
+.git/
+.vercel/
